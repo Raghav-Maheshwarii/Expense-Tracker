@@ -55,7 +55,7 @@ function createTranactionElement(ele){
 
     li.innerHTML = `
         <span>${ele.description}</span>
-        <span>${ele.amount}
+        <span>${ele.amount.toLocaleString("en-IN", {style: "currency",currency: "INR"}) }
             <button class = "delete-btn" onclick = "removeTransaction(${ele.id})" > x </button>
         </span>
     `
